@@ -1,4 +1,4 @@
-package examplemod.examples;
+package com.whitespace.necesse.debugtoolkit.examples;
 
 import necesse.engine.localization.Localization;
 import necesse.engine.network.gameNetworkData.GNDItemMap;
